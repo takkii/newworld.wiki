@@ -1,14 +1,14 @@
-### 使い方
+### How to use, for it.
 
 ```markdown
-# プロジェクトへ移動
+# Go to project
 cd overdrive
 
-# 依存ライブラリの解消
+# Remove dependent libraries
 npm install
 
-# 簡易サーバ起動
+# Start simple server
 node app.js
 ```
 
-※ MITライセンスです。
+※ This Project is MIT License.
